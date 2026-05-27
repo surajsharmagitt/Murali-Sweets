@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-maroon: #6B1A1A;
+  --color-maroon-deep: #3D0E0E;
+  --color-gold: #C19A5B;
+  --color-cream: #FDF6E3;
+  --color-offwhite: #FAF3E0;
+  --color-card: #FFF8EC;
+  --color-text-primary: #1A0A0A;
+  --color-text-secondary: #5C3D2E;
+  --color-footer-bg: #1A0505;
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-text-primary);
+  background-color: var(--color-cream);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-cream);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-maroon);
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Line clamp for card titles */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Repeating gold-colored sweets background pattern at 4% opacity */
+.bg-sweet-pattern {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'><g stroke='%23C19A5B' stroke-opacity='0.04' stroke-width='1.2' fill='none'><path d='M30,30 C38,20 50,20 58,30 C66,40 66,52 58,62 C50,72 38,72 30,62 C22,52 22,40 30,30' /><circle cx='110' cy='40' r='18' stroke-dasharray='3,3' /><polygon points='45,110 30,135 60,135' /><polygon points='115,100 100,115 115,130 130,115' /></g></svg>");
+  background-repeat: repeat;
+}
